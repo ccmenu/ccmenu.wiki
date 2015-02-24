@@ -20,7 +20,7 @@ List of servers (in alphabetical order) that are known to work with CCMenu
 
 ## CruiseControl.rb
 
-* Server home: <http://www.cruisecontrolnet.org/>
+* Server home: <http://cruisecontrolrb.thoughtworks.com/>
 * Default feed location: `/XmlStatusReport.aspx` or `/ccnet/XmlStatusReport.aspx`
 * Autodetect feed URL: supported
 
