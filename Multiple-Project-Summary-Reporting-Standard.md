@@ -6,7 +6,7 @@ If a Continuous Integration server can offer a standard summary format, and a re
 
 Over the years the _cctray_ format has become the de-facto standard for this purpose. Many CI servers implement their own, richer, APIs but also implement the a _cctray_ feed to support various monitoring tools, including CCMenu.
 
-The remainder of this pages describes the format. The information was resurrected from its [original home](http://web.archive.org/web/20090830044629/http://confluence.public.thoughtworks.org/display/CI/Multiple+Project+Summary+Reporting+Standard).
+The remainder of this page describes the format. The information was resurrected from its [original home](http://web.archive.org/web/20090830044629/http://confluence.public.thoughtworks.org/display/CI/Multiple+Project+Summary+Reporting+Standard).
 
 
 ## Description
@@ -51,9 +51,8 @@ Clients that consume this XML should not rely on any optional attribute being pr
             webUrl="http://mrtickle/ccnet/"/>
     </Projects>
 
+
 ### Schema
-
-
 
     <?xml version="1.0" encoding="UTF-8" ?>
     <xs:schema elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
