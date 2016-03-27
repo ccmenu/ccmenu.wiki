@@ -1,5 +1,10 @@
 List of servers (in alphabetical order) that are known to work with CCMenu
 
+### BuddyBuild
+
+* Server home: <https://www.buddybuild.com/>
+* Setup instructions: <http://docs.buddybuild.com/docs/ccmenu>
+
 ### CircleCI
 
 * Server home: <https://circleci.com/>
