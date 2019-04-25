@@ -1,3 +1,5 @@
+**Note: The current specification of the cctray format now lives at https://cctray.org/**
+
 ## Introduction
 
 Various Continuous Integration monitoring / reporting tools exist. These tools work by polling Continuous Integration servers for summary information and presenting it appropriately to users.
