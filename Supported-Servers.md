@@ -1,1 +1,1 @@
-This content has moved to https://cctray.org/servers/
+This content has been moved to https://cctray.org/servers/
