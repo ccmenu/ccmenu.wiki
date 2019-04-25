@@ -1,5 +1,3 @@
-**Note: The current specification of the cctray format now lives at https://cctray.org/**
-
 ## Introduction
 
 Various Continuous Integration monitoring / reporting tools exist. These tools work by polling Continuous Integration servers for summary information and presenting it appropriately to users.
@@ -9,6 +7,10 @@ If a Continuous Integration server can offer a standard summary format, and a re
 Over the years the _cctray_ format has become the de-facto standard for this purpose. Many CI servers implement their own, richer, APIs but also implement the a _cctray_ feed to support various monitoring tools, including CCMenu.
 
 The remainder of this page describes the format. The information was resurrected from its [original home](http://web.archive.org/web/20090830044629/http://confluence.public.thoughtworks.org/display/CI/Multiple+Project+Summary+Reporting+Standard).
+
+***
+**Note: The specification of the cctray format is now maintained at https://cctray.org/**
+***
 
 
 ## Description
